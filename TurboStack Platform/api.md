@@ -405,13 +405,13 @@ Supported deploy types:
 
 - `deploy`
 - `fullDeploy`
-- `fullResetDeploy`
+- `fullDeleteDeploy`
 
 **Request body shape**
 
 ```json
 {
-  "type": "deploy | fullDeploy | fullResetDeploy"
+  "type": "deploy | fullDeploy | fullDeleteDeploy"
 }
 ```
 
@@ -424,7 +424,7 @@ curl --request POST \
   --header 'Accept: application/json' \
   --header 'Content-Type: application/json' \
   --data '{
-    "type": "deploy | fullDeploy | fullResetDeploy"
+    "type": "deploy | fullDeploy | fullDeleteDeploy"
   }'
 ```
 
